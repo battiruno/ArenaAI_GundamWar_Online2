@@ -1,1 +1,1 @@
-# ArenaAI_GundamWar_Online2
+# ArenaAI_GWO2
